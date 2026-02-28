@@ -3,7 +3,7 @@
     "private": true,
     "scripts": {},
     "dependencies": {
-        "lerna": "6.6.2",
+        "lerna": "9.0.5",
         "typescript": "3.8.3"
     }
 }
